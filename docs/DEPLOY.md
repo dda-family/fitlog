@@ -46,10 +46,12 @@ GLB·JSON·SVG는 `_appRootURL()`이 오디오 경로(assets/sounds/rest-end.mp3
 
 맥북에서 VSCode로 파일을 고친 뒤:
 ```bash
-git add -A
+git add app.js service-worker.js   # 예: 변경한 파일만 명시
+git diff --cached --stat            # 스테이징 목록 확인
 git commit -m "수정 내용 요약"
 git push
 ```
+일괄 스테이징(`git add -A` / `.` / `-u`, `git commit -a`) 금지와 커밋 금지 파일 목록은 CLAUDE.md §8을 따른다. commit/push는 사용자 승인 후.
 1~2분 뒤 GitHub Pages가 자동 반영한다. iPhone PWA는 다음 실행 시 새 버전을 받는다.
 
 ---

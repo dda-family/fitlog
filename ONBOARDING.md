@@ -35,11 +35,13 @@ GitHub: https://github.com/dda-family/fitlog
 ## 4. 배포 워크플로우
 
 ```bash
-git add -A
+git add app.js service-worker.js   # 예: 변경한 파일만 명시
+git diff --cached --stat            # 스테이징 목록 확인
 git commit -m "수정 내용"
 git push
 # → 1~2분 뒤 GitHub Pages 자동 반영
 ```
+일괄 스테이징(`git add -A` / `.` / `-u`, `git commit -a`) 금지와 커밋 금지 파일 목록은 CLAUDE.md §8을 따른다. commit/push는 사용자 승인 후.
 
 ---
 
@@ -76,9 +78,6 @@ git push
 
 ## 7. 문서 우선순위
 
-1. 최근 사용자 요구사항
-2. docs/DECISIONS.md
-3. docs/PRODUCT_SPEC.md → UX_SPEC.md → DATA_SPEC.md
-4. CLAUDE.md
+문서 간 충돌 시 우선순위는 CLAUDE.md §6을 따른다(이 문서에 따로 두지 않는다).
 
 새 작업 전 항상 CLAUDE.md → docs/DECISIONS.md 먼저 읽을 것.
